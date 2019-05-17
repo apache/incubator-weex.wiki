@@ -1,1 +1,1 @@
-RoadMap: http://weex.io/community/roadmap.html#weexcore
+Please join us through [Mailing List](https://weex.apache.org/guide/contribute/how-to-contribute.html#mailing-list)
